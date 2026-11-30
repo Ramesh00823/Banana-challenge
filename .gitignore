@@ -1,0 +1,3 @@
+data/database.json
+*.log
+.DS_Store
