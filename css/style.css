@@ -1,0 +1,203 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #222;
+}
+
+nav {
+    background: #222;
+    color: white;
+    padding: 18px 40px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.auth-box {
+    width: 400px;
+    max-width: 90%;
+    margin: 80px auto;
+    background: white;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.auth-box input {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button,
+.button {
+    display: inline-block;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    background: #f0a500;
+    color: white;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+
+.back-button {
+    padding: 10px 18px;
+    background: #0056b3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.back-button:hover {
+    background: #003f85;
+}
+
+
+button:hover,
+.button:hover {
+    opacity: 0.85;
+}
+
+.error {
+    background: #ffd9d9;
+    color: #a00000;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+.success {
+    background: #d9ffd9;
+    color: #087a08;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+}
+
+.container {
+    width: 900px;
+    max-width: 90%;
+    margin: 50px auto;
+}
+
+.stats {
+    display: flex;
+    gap: 20px;
+    margin: 30px 0;
+}
+
+.stat-card {
+    flex: 1;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.stat-card p {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.game-card {
+    background: white;
+    padding: 40px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.game-container {
+    width: 900px;
+    max-width: 95%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.game-header {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.game-info {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.game-area {
+    margin-top: 25px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.question-card img {
+    max-width: 100%;
+    max-height: 400px;
+    margin: 20px auto;
+}
+
+.answer-section {
+    margin-top: 20px;
+}
+
+.answer-section input {
+    padding: 13px;
+    width: 250px;
+    font-size: 18px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.feedback {
+    margin: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.feedback.correct {
+    background: #d9ffd9;
+    color: green;
+}
+
+.feedback.wrong {
+    background: #ffd9d9;
+    color: darkred;
+}
+
+.loading {
+    background: white;
+    padding: 40px;
+    margin-top: 25px;
+    border-radius: 12px;
+}
+
+.game-over {
+    background: white;
+    padding: 50px;
+    margin-top: 30px;
+    border-radius: 12px;
+}
